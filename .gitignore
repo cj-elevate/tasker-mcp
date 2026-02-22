@@ -1,0 +1,44 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+mcp-server
+tasker-mcp-server-*
+
+# Go
+/vendor/
+go.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+/build/
+/bin/
+
+# Node (utils)
+node_modules/
+package-lock.json
+
+# Secrets
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary
+tmp/
+*.tmp
